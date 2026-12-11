@@ -33,8 +33,8 @@ GitHub is not just a place to publish code. It is a place to read and learn.
 | VPN & proxies | 4 | 3 |
 | AI & agents | 3 | 0 |
 | Automation | 3 | 0 |
-| Systems & algorithms | 12 | 0 |
+| Systems & algorithms | 18 | 0 |
 | Games | 6 | 0 |
-| Apps & web | 9 | 0 |
+| Apps & web | 8 | 0 |
 | Learning | 2 | 2 |
-| Other | 6 | 0 |
+| Other | 1 | 0 |
