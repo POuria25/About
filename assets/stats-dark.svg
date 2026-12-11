@@ -1,0 +1,661 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="996" viewBox="0 0 880 996" role="img" aria-label="whoami: Pouria Katouzian: 59 repositories, 11 private, 48 public">
+<style>text{font-family:-apple-system,"SF Pro Display",Inter,"Segoe UI",Roboto,sans-serif;fill:#F0F6FC}.g{fill:#9198A1}.b{font-weight:700}.s{font-weight:600}
+.mono{font-family:SFMono-Regular,Menlo,Consolas,"Cascadia Mono","DejaVu Sans Mono",monospace;font-size:20px}.on{animation:on .01s linear both}@keyframes on{from{opacity:0}to{opacity:1}}
+.blink{animation:blink 1.1s step-end 1.9s infinite}@keyframes blink{50%{opacity:0}}
+.rise{animation:2.0s cubic-bezier(.25,.46,.45,.94) 2.0s both}.cnt{animation:2.0s step-end 2.0s both}
+.ring{animation-name:draw}@keyframes draw{from{stroke-dasharray:0 2000}}
+.col{transform-box:fill-box;transform-origin:center bottom;animation-name:up}@keyframes up{from{transform:scaleY(.001)}}
+.bar{transform-box:fill-box;transform-origin:left center;animation-name:grow}@keyframes grow{from{transform:scaleX(.001)}}
+@keyframes move{0%{transform:translateX(0);opacity:1}28.57%{transform:translateX(12px);opacity:1}38.86%{transform:translateX(24px);opacity:1}49.14%{transform:translateX(36px);opacity:1}59.43%{transform:translateX(48px);opacity:1}69.71%{transform:translateX(60px);opacity:1}80.00%{transform:translateX(72px);opacity:1}100%{transform:translateX(72px);opacity:0}}.c1{opacity:0;animation:move 1.75s step-end both}
+@keyframes k59x73{0.00%{transform:translateY(-0px)}0.85%{transform:translateY(-73px)}2.58%{transform:translateY(-146px)}3.45%{transform:translateY(-219px)}5.22%{transform:translateY(-292px)}6.12%{transform:translateY(-365px)}7.94%{transform:translateY(-438px)}8.87%{transform:translateY(-511px)}10.75%{transform:translateY(-584px)}11.70%{transform:translateY(-657px)}13.64%{transform:translateY(-730px)}14.63%{transform:translateY(-803px)}16.64%{transform:translateY(-876px)}17.66%{transform:translateY(-949px)}19.75%{transform:translateY(-1022px)}20.81%{transform:translateY(-1095px)}22.98%{transform:translateY(-1168px)}24.09%{transform:translateY(-1241px)}26.35%{transform:translateY(-1314px)}27.51%{transform:translateY(-1387px)}29.89%{transform:translateY(-1460px)}31.11%{transform:translateY(-1533px)}32.35%{transform:translateY(-1606px)}34.91%{transform:translateY(-1679px)}36.22%{transform:translateY(-1752px)}38.94%{transform:translateY(-1825px)}40.34%{transform:translateY(-1898px)}43.25%{transform:translateY(-1971px)}44.77%{transform:translateY(-2044px)}47.92%{transform:translateY(-2117px)}49.58%{transform:translateY(-2190px)}53.06%{transform:translateY(-2263px)}54.90%{transform:translateY(-2336px)}58.83%{transform:translateY(-2409px)}60.94%{transform:translateY(-2482px)}65.56%{transform:translateY(-2555px)}68.11%{transform:translateY(-2628px)}73.96%{transform:translateY(-2701px)}77.45%{transform:translateY(-2774px)}86.98%{transform:translateY(-2847px)}100.00%{transform:translateY(-2920px)}}.k59x73{animation-name:k59x73}
+@keyframes k11x28{0.00%{transform:translateY(-0px)}4.65%{transform:translateY(-28px)}9.55%{transform:translateY(-56px)}14.72%{transform:translateY(-84px)}20.23%{transform:translateY(-112px)}26.15%{transform:translateY(-140px)}32.58%{transform:translateY(-168px)}39.70%{transform:translateY(-196px)}47.78%{transform:translateY(-224px)}57.36%{transform:translateY(-252px)}69.85%{transform:translateY(-280px)}100.00%{transform:translateY(-308px)}}.k11x28{animation-name:k11x28}
+@keyframes k48x28{0.00%{transform:translateY(-0px)}1.05%{transform:translateY(-28px)}2.11%{transform:translateY(-56px)}4.26%{transform:translateY(-84px)}5.35%{transform:translateY(-112px)}6.46%{transform:translateY(-140px)}7.58%{transform:translateY(-168px)}8.71%{transform:translateY(-196px)}11.02%{transform:translateY(-224px)}12.20%{transform:translateY(-252px)}13.40%{transform:translateY(-280px)}14.61%{transform:translateY(-308px)}15.84%{transform:translateY(-336px)}18.35%{transform:translateY(-364px)}19.64%{transform:translateY(-392px)}20.94%{transform:translateY(-420px)}22.27%{transform:translateY(-448px)}23.62%{transform:translateY(-476px)}26.40%{transform:translateY(-504px)}27.83%{transform:translateY(-532px)}29.29%{transform:translateY(-560px)}30.78%{transform:translateY(-588px)}32.30%{transform:translateY(-616px)}35.45%{transform:translateY(-644px)}37.08%{transform:translateY(-672px)}38.76%{transform:translateY(-700px)}40.49%{transform:translateY(-728px)}42.26%{transform:translateY(-756px)}45.99%{transform:translateY(-784px)}47.96%{transform:translateY(-812px)}50.00%{transform:translateY(-840px)}52.13%{transform:translateY(-868px)}54.36%{transform:translateY(-896px)}59.18%{transform:translateY(-924px)}61.81%{transform:translateY(-952px)}64.64%{transform:translateY(-980px)}67.73%{transform:translateY(-1008px)}71.13%{transform:translateY(-1036px)}79.59%{transform:translateY(-1064px)}85.57%{transform:translateY(-1092px)}100.00%{transform:translateY(-1120px)}}.k48x28{animation-name:k48x28}
+@keyframes k9x28{0.00%{transform:translateY(-0px)}5.72%{transform:translateY(-28px)}11.81%{transform:translateY(-56px)}18.35%{transform:translateY(-84px)}25.46%{transform:translateY(-112px)}33.33%{transform:translateY(-140px)}42.26%{transform:translateY(-168px)}52.86%{transform:translateY(-196px)}66.67%{transform:translateY(-224px)}100.00%{transform:translateY(-252px)}}.k9x28{animation-name:k9x28}
+@keyframes k41x20{0.00%{transform:translateY(-0px)}1.23%{transform:translateY(-20px)}2.47%{transform:translateY(-40px)}3.73%{transform:translateY(-60px)}5.00%{transform:translateY(-80px)}6.30%{transform:translateY(-100px)}7.61%{transform:translateY(-120px)}8.94%{transform:translateY(-140px)}10.29%{transform:translateY(-160px)}11.65%{transform:translateY(-180px)}13.05%{transform:translateY(-200px)}14.46%{transform:translateY(-220px)}15.90%{transform:translateY(-240px)}17.36%{transform:translateY(-260px)}18.85%{transform:translateY(-280px)}20.37%{transform:translateY(-300px)}21.91%{transform:translateY(-320px)}23.49%{transform:translateY(-340px)}25.10%{transform:translateY(-360px)}26.75%{transform:translateY(-380px)}28.43%{transform:translateY(-400px)}31.93%{transform:translateY(-420px)}33.74%{transform:translateY(-440px)}35.61%{transform:translateY(-460px)}37.53%{transform:translateY(-480px)}39.51%{transform:translateY(-500px)}41.57%{transform:translateY(-520px)}43.69%{transform:translateY(-540px)}45.90%{transform:translateY(-560px)}48.20%{transform:translateY(-580px)}50.61%{transform:translateY(-600px)}53.15%{transform:translateY(-620px)}55.83%{transform:translateY(-640px)}58.68%{transform:translateY(-660px)}61.75%{transform:translateY(-680px)}65.08%{transform:translateY(-700px)}68.77%{transform:translateY(-720px)}72.95%{transform:translateY(-740px)}77.91%{transform:translateY(-760px)}84.38%{transform:translateY(-780px)}100.00%{transform:translateY(-800px)}}.k41x20{animation-name:k41x20}
+@keyframes k12x18{0.00%{transform:translateY(-0px)}4.26%{transform:translateY(-18px)}8.71%{transform:translateY(-36px)}13.40%{transform:translateY(-54px)}18.35%{transform:translateY(-72px)}23.62%{transform:translateY(-90px)}29.29%{transform:translateY(-108px)}35.45%{transform:translateY(-126px)}42.26%{transform:translateY(-144px)}50.00%{transform:translateY(-162px)}59.18%{transform:translateY(-180px)}71.13%{transform:translateY(-198px)}100.00%{transform:translateY(-216px)}}.k12x18{animation-name:k12x18}
+@keyframes k10x18{0.00%{transform:translateY(-0px)}5.13%{transform:translateY(-18px)}10.56%{transform:translateY(-36px)}16.33%{transform:translateY(-54px)}22.54%{transform:translateY(-72px)}29.29%{transform:translateY(-90px)}36.75%{transform:translateY(-108px)}45.23%{transform:translateY(-126px)}55.28%{transform:translateY(-144px)}68.38%{transform:translateY(-162px)}100.00%{transform:translateY(-180px)}}.k10x18{animation-name:k10x18}
+@keyframes k4x18{0.00%{transform:translateY(-0px)}13.40%{transform:translateY(-18px)}29.29%{transform:translateY(-36px)}50.00%{transform:translateY(-54px)}100.00%{transform:translateY(-72px)}}.k4x18{animation-name:k4x18}
+@keyframes k3x18{0.00%{transform:translateY(-0px)}18.35%{transform:translateY(-18px)}42.26%{transform:translateY(-36px)}100.00%{transform:translateY(-54px)}}.k3x18{animation-name:k3x18}
+@keyframes k2x18{0.00%{transform:translateY(-0px)}29.29%{transform:translateY(-18px)}100.00%{transform:translateY(-36px)}}.k2x18{animation-name:k2x18}
+@keyframes k1x18{0.00%{transform:translateY(-0px)}100.00%{transform:translateY(-18px)}}.k1x18{animation-name:k1x18}
+@keyframes k6x18{0.00%{transform:translateY(-0px)}8.71%{transform:translateY(-18px)}18.35%{transform:translateY(-36px)}29.29%{transform:translateY(-54px)}42.26%{transform:translateY(-72px)}59.18%{transform:translateY(-90px)}100.00%{transform:translateY(-108px)}}.k6x18{animation-name:k6x18}
+.l0{animation-name:l0}@keyframes l0{from{transform:translateY(62.0px)}}
+@keyframes k6x24{0.00%{transform:translateY(-0px)}8.71%{transform:translateY(-24px)}18.35%{transform:translateY(-48px)}29.29%{transform:translateY(-72px)}42.26%{transform:translateY(-96px)}59.18%{transform:translateY(-120px)}100.00%{transform:translateY(-144px)}}.k6x24{animation-name:k6x24}
+.l1{animation-name:l1}@keyframes l1{from{transform:translateY(73.7px)}}
+@keyframes k7x24{0.00%{transform:translateY(-0px)}7.42%{transform:translateY(-24px)}15.48%{transform:translateY(-48px)}24.41%{transform:translateY(-72px)}34.53%{transform:translateY(-96px)}46.55%{transform:translateY(-120px)}62.20%{transform:translateY(-144px)}100.00%{transform:translateY(-168px)}}.k7x24{animation-name:k7x24}
+.l2{animation-name:l2}@keyframes l2{from{transform:translateY(38.7px)}}
+@keyframes k4x24{0.00%{transform:translateY(-0px)}13.40%{transform:translateY(-24px)}29.29%{transform:translateY(-48px)}50.00%{transform:translateY(-72px)}100.00%{transform:translateY(-96px)}}.k4x24{animation-name:k4x24}
+.l3{animation-name:l3}@keyframes l3{from{transform:translateY(27.0px)}}
+@keyframes k3x24{0.00%{transform:translateY(-0px)}18.35%{transform:translateY(-24px)}42.26%{transform:translateY(-48px)}100.00%{transform:translateY(-72px)}}.k3x24{animation-name:k3x24}
+.l4{animation-name:l4}@keyframes l4{from{transform:translateY(27.0px)}}
+.l5{animation-name:l5}@keyframes l5{from{transform:translateY(202.0px)}}
+@keyframes k18x24{0.00%{transform:translateY(-0px)}2.82%{transform:translateY(-24px)}5.72%{transform:translateY(-48px)}8.71%{transform:translateY(-72px)}11.81%{transform:translateY(-96px)}15.02%{transform:translateY(-120px)}18.35%{transform:translateY(-144px)}21.83%{transform:translateY(-168px)}25.46%{transform:translateY(-192px)}29.29%{transform:translateY(-216px)}33.33%{transform:translateY(-240px)}37.64%{transform:translateY(-264px)}42.26%{transform:translateY(-288px)}47.30%{transform:translateY(-312px)}52.86%{transform:translateY(-336px)}59.18%{transform:translateY(-360px)}66.67%{transform:translateY(-384px)}76.43%{transform:translateY(-408px)}100.00%{transform:translateY(-432px)}}.k18x24{animation-name:k18x24}
+.l6{animation-name:l6}@keyframes l6{from{transform:translateY(62.0px)}}
+.l7{animation-name:l7}@keyframes l7{from{transform:translateY(97.0px)}}
+@keyframes k9x24{0.00%{transform:translateY(-0px)}5.72%{transform:translateY(-24px)}11.81%{transform:translateY(-48px)}18.35%{transform:translateY(-72px)}25.46%{transform:translateY(-96px)}33.33%{transform:translateY(-120px)}42.26%{transform:translateY(-144px)}52.86%{transform:translateY(-168px)}66.67%{transform:translateY(-192px)}100.00%{transform:translateY(-216px)}}.k9x24{animation-name:k9x24}
+.l8{animation-name:l8}@keyframes l8{from{transform:translateY(20.0px)}}
+@keyframes k2x24{0.00%{transform:translateY(-0px)}29.29%{transform:translateY(-24px)}100.00%{transform:translateY(-48px)}}.k2x24{animation-name:k2x24}
+.l9{animation-name:l9}@keyframes l9{from{transform:translateY(20.0px)}}
+@keyframes k1x24{0.00%{transform:translateY(-0px)}100.00%{transform:translateY(-24px)}}.k1x24{animation-name:k1x24}
+@keyframes k6x42{0.00%{transform:translateY(-0px)}8.71%{transform:translateY(-42px)}18.35%{transform:translateY(-84px)}29.29%{transform:translateY(-126px)}42.26%{transform:translateY(-168px)}59.18%{transform:translateY(-210px)}100.00%{transform:translateY(-252px)}}.k6x42{animation-name:k6x42}
+@keyframes k7x42{0.00%{transform:translateY(-0px)}7.42%{transform:translateY(-42px)}15.48%{transform:translateY(-84px)}24.41%{transform:translateY(-126px)}34.53%{transform:translateY(-168px)}46.55%{transform:translateY(-210px)}62.20%{transform:translateY(-252px)}100.00%{transform:translateY(-294px)}}.k7x42{animation-name:k7x42}
+@keyframes k4x42{0.00%{transform:translateY(-0px)}13.40%{transform:translateY(-42px)}29.29%{transform:translateY(-84px)}50.00%{transform:translateY(-126px)}100.00%{transform:translateY(-168px)}}.k4x42{animation-name:k4x42}
+@keyframes k3x42{0.00%{transform:translateY(-0px)}18.35%{transform:translateY(-42px)}42.26%{transform:translateY(-84px)}100.00%{transform:translateY(-126px)}}.k3x42{animation-name:k3x42}
+@keyframes k18x42{0.00%{transform:translateY(-0px)}2.82%{transform:translateY(-42px)}5.72%{transform:translateY(-84px)}8.71%{transform:translateY(-126px)}11.81%{transform:translateY(-168px)}15.02%{transform:translateY(-210px)}18.35%{transform:translateY(-252px)}21.83%{transform:translateY(-294px)}25.46%{transform:translateY(-336px)}29.29%{transform:translateY(-378px)}33.33%{transform:translateY(-420px)}37.64%{transform:translateY(-462px)}42.26%{transform:translateY(-504px)}47.30%{transform:translateY(-546px)}52.86%{transform:translateY(-588px)}59.18%{transform:translateY(-630px)}66.67%{transform:translateY(-672px)}76.43%{transform:translateY(-714px)}100.00%{transform:translateY(-756px)}}.k18x42{animation-name:k18x42}
+@keyframes k9x42{0.00%{transform:translateY(-0px)}5.72%{transform:translateY(-42px)}11.81%{transform:translateY(-84px)}18.35%{transform:translateY(-126px)}25.46%{transform:translateY(-168px)}33.33%{transform:translateY(-210px)}42.26%{transform:translateY(-252px)}52.86%{transform:translateY(-294px)}66.67%{transform:translateY(-336px)}100.00%{transform:translateY(-378px)}}.k9x42{animation-name:k9x42}
+@keyframes k2x42{0.00%{transform:translateY(-0px)}29.29%{transform:translateY(-42px)}100.00%{transform:translateY(-84px)}}.k2x42{animation-name:k2x42}
+@keyframes k1x42{0.00%{transform:translateY(-0px)}100.00%{transform:translateY(-42px)}}.k1x42{animation-name:k1x42}</style>
+<defs><g id="glow" filter="url(#wash)"><circle cx="110" cy="270" r="120" fill="#007AFF" fill-opacity="0.17"/><circle cx="720" cy="260" r="130" fill="#5AC8FA" fill-opacity="0.17"/><circle cx="170" cy="600" r="150" fill="#34C759" fill-opacity="0.17"/><circle cx="650" cy="540" r="170" fill="#007AFF" fill-opacity="0.17"/><circle cx="80" cy="890" r="120" fill="#FF9500" fill-opacity="0.17"/><circle cx="500" cy="880" r="150" fill="#5AC8FA" fill-opacity="0.17"/><circle cx="830" cy="800" r="110" fill="#AF52DE" fill-opacity="0.17"/></g><filter id="wash" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1280" height="1396"><feGaussianBlur stdDeviation="50"/></filter><filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="9"/></filter><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.085"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.03"/><stop offset="1" stop-color="#fff" stop-opacity="0.055"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.24"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0.18"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="0.7" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.1"/></linearGradient></defs>
+<rect x="4.5" y="4.5" width="871" height="145" rx="18" fill="#050505" stroke="#30363D"/>
+<circle cx="28" cy="26" r="6" fill="#FF5F57"/>
+<circle cx="48" cy="26" r="6" fill="#FEBC2E"/>
+<circle cx="68" cy="26" r="6" fill="#28C840"/>
+<text class="mono" x="28" y="64" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A">pouria@github:~$</text>
+<text class="mono on" x="232" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.50s">w</text>
+<text class="mono on" x="244" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.68s">h</text>
+<text class="mono on" x="256" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.86s">o</text>
+<text class="mono on" x="268" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.04s">a</text>
+<text class="mono on" x="280" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.22s">m</text>
+<text class="mono on" x="292" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.40s">i</text>
+<rect class="c1" x="232" y="47" width="11" height="21" fill="#39FF6A"/>
+<text class="mono on" x="28" y="96" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#B6FFC9;animation-delay:1.70s" font-weight="700">Pouria Katouzian</text>
+<text class="mono on" x="28" y="128" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A;animation-delay:1.90s">pouria@github:~$</text>
+<g class="on" style="animation-delay:1.9s"><rect class="blink" x="232" y="111" width="11" height="21" fill="#39FF6A"/></g>
+<text x="8" y="196" font-size="30" class="b">GitHub</text><text x="130" y="196" font-size="16" class="g">Publish, read and learn</text><text x="872" y="196" font-size="14" class="g" text-anchor="end">11 December 2026</text>
+<clipPath id="c0"><rect x="4" y="212" width="872" height="104" rx="24"/></clipPath><g clip-path="url(#c0)"><use href="#glow"/></g>
+<rect x="4" y="212" width="872" height="104" rx="24" fill="url(#glass)"/>
+<rect x="4.75" y="212.75" width="870.5" height="102.5" rx="23.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="6" y="214" width="868" height="100" rx="22" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<clipPath id="n1"><rect x="29.0" y="221.0" width="84.0" height="65.0"/></clipPath><g clip-path="url(#n1)"><g class="cnt k59x73" transform="translate(0 -2920)">
+<text x="32.0" y="272.0" font-size="52" class="b" text-anchor="start">0</text>
+<text x="32.0" y="345.0" font-size="52" class="b" text-anchor="start">1</text>
+<text x="32.0" y="418.0" font-size="52" class="b" text-anchor="start">3</text>
+<text x="32.0" y="491.0" font-size="52" class="b" text-anchor="start">4</text>
+<text x="32.0" y="564.0" font-size="52" class="b" text-anchor="start">6</text>
+<text x="32.0" y="637.0" font-size="52" class="b" text-anchor="start">7</text>
+<text x="32.0" y="710.0" font-size="52" class="b" text-anchor="start">9</text>
+<text x="32.0" y="783.0" font-size="52" class="b" text-anchor="start">10</text>
+<text x="32.0" y="856.0" font-size="52" class="b" text-anchor="start">12</text>
+<text x="32.0" y="929.0" font-size="52" class="b" text-anchor="start">13</text>
+<text x="32.0" y="1002.0" font-size="52" class="b" text-anchor="start">15</text>
+<text x="32.0" y="1075.0" font-size="52" class="b" text-anchor="start">16</text>
+<text x="32.0" y="1148.0" font-size="52" class="b" text-anchor="start">18</text>
+<text x="32.0" y="1221.0" font-size="52" class="b" text-anchor="start">19</text>
+<text x="32.0" y="1294.0" font-size="52" class="b" text-anchor="start">21</text>
+<text x="32.0" y="1367.0" font-size="52" class="b" text-anchor="start">22</text>
+<text x="32.0" y="1440.0" font-size="52" class="b" text-anchor="start">24</text>
+<text x="32.0" y="1513.0" font-size="52" class="b" text-anchor="start">25</text>
+<text x="32.0" y="1586.0" font-size="52" class="b" text-anchor="start">27</text>
+<text x="32.0" y="1659.0" font-size="52" class="b" text-anchor="start">28</text>
+<text x="32.0" y="1732.0" font-size="52" class="b" text-anchor="start">30</text>
+<text x="32.0" y="1805.0" font-size="52" class="b" text-anchor="start">31</text>
+<text x="32.0" y="1878.0" font-size="52" class="b" text-anchor="start">32</text>
+<text x="32.0" y="1951.0" font-size="52" class="b" text-anchor="start">34</text>
+<text x="32.0" y="2024.0" font-size="52" class="b" text-anchor="start">35</text>
+<text x="32.0" y="2097.0" font-size="52" class="b" text-anchor="start">37</text>
+<text x="32.0" y="2170.0" font-size="52" class="b" text-anchor="start">38</text>
+<text x="32.0" y="2243.0" font-size="52" class="b" text-anchor="start">40</text>
+<text x="32.0" y="2316.0" font-size="52" class="b" text-anchor="start">41</text>
+<text x="32.0" y="2389.0" font-size="52" class="b" text-anchor="start">43</text>
+<text x="32.0" y="2462.0" font-size="52" class="b" text-anchor="start">44</text>
+<text x="32.0" y="2535.0" font-size="52" class="b" text-anchor="start">46</text>
+<text x="32.0" y="2608.0" font-size="52" class="b" text-anchor="start">47</text>
+<text x="32.0" y="2681.0" font-size="52" class="b" text-anchor="start">49</text>
+<text x="32.0" y="2754.0" font-size="52" class="b" text-anchor="start">50</text>
+<text x="32.0" y="2827.0" font-size="52" class="b" text-anchor="start">52</text>
+<text x="32.0" y="2900.0" font-size="52" class="b" text-anchor="start">53</text>
+<text x="32.0" y="2973.0" font-size="52" class="b" text-anchor="start">55</text>
+<text x="32.0" y="3046.0" font-size="52" class="b" text-anchor="start">56</text>
+<text x="32.0" y="3119.0" font-size="52" class="b" text-anchor="start">58</text>
+<text x="32.0" y="3192.0" font-size="52" class="b" text-anchor="start">59</text>
+</g></g>
+<text x="33" y="298" font-size="15" class="g">repositories</text>
+<clipPath id="split"><rect x="220" y="236" width="628" height="18" rx="9"/></clipPath><rect x="220" y="236" width="628" height="18" rx="9" fill="#9198A1" fill-opacity="0.2"/>
+<g clip-path="url(#split)"><g class="rise bar"><rect x="220" y="236" width="628" height="18" fill="#32ADE6"/><rect x="220" y="236" width="117.1" height="18" fill="#E6EDF3"/></g></g>
+<circle cx="226" cy="283" r="6" fill="#E6EDF3"/>
+<clipPath id="n2"><rect x="229.8" y="270.4" width="36.0" height="25.0"/></clipPath><g clip-path="url(#n2)"><g class="cnt k11x28" transform="translate(0 -308)">
+<text x="262.8" y="290.0" font-size="20" class="b" text-anchor="end">0</text>
+<text x="262.8" y="318.0" font-size="20" class="b" text-anchor="end">1</text>
+<text x="262.8" y="346.0" font-size="20" class="b" text-anchor="end">2</text>
+<text x="262.8" y="374.0" font-size="20" class="b" text-anchor="end">3</text>
+<text x="262.8" y="402.0" font-size="20" class="b" text-anchor="end">4</text>
+<text x="262.8" y="430.0" font-size="20" class="b" text-anchor="end">5</text>
+<text x="262.8" y="458.0" font-size="20" class="b" text-anchor="end">6</text>
+<text x="262.8" y="486.0" font-size="20" class="b" text-anchor="end">7</text>
+<text x="262.8" y="514.0" font-size="20" class="b" text-anchor="end">8</text>
+<text x="262.8" y="542.0" font-size="20" class="b" text-anchor="end">9</text>
+<text x="262.8" y="570.0" font-size="20" class="b" text-anchor="end">10</text>
+<text x="262.8" y="598.0" font-size="20" class="b" text-anchor="end">11</text>
+</g></g>
+<text x="269.8" y="290" font-size="15" class="g">private</text>
+<circle cx="441" cy="283" r="6" fill="#32ADE6"/>
+<clipPath id="n3"><rect x="444.8" y="270.4" width="36.0" height="25.0"/></clipPath><g clip-path="url(#n3)"><g class="cnt k48x28" transform="translate(0 -1120)">
+<text x="477.8" y="290.0" font-size="20" class="b" text-anchor="end">0</text>
+<text x="477.8" y="318.0" font-size="20" class="b" text-anchor="end">1</text>
+<text x="477.8" y="346.0" font-size="20" class="b" text-anchor="end">2</text>
+<text x="477.8" y="374.0" font-size="20" class="b" text-anchor="end">4</text>
+<text x="477.8" y="402.0" font-size="20" class="b" text-anchor="end">5</text>
+<text x="477.8" y="430.0" font-size="20" class="b" text-anchor="end">6</text>
+<text x="477.8" y="458.0" font-size="20" class="b" text-anchor="end">7</text>
+<text x="477.8" y="486.0" font-size="20" class="b" text-anchor="end">8</text>
+<text x="477.8" y="514.0" font-size="20" class="b" text-anchor="end">10</text>
+<text x="477.8" y="542.0" font-size="20" class="b" text-anchor="end">11</text>
+<text x="477.8" y="570.0" font-size="20" class="b" text-anchor="end">12</text>
+<text x="477.8" y="598.0" font-size="20" class="b" text-anchor="end">13</text>
+<text x="477.8" y="626.0" font-size="20" class="b" text-anchor="end">14</text>
+<text x="477.8" y="654.0" font-size="20" class="b" text-anchor="end">16</text>
+<text x="477.8" y="682.0" font-size="20" class="b" text-anchor="end">17</text>
+<text x="477.8" y="710.0" font-size="20" class="b" text-anchor="end">18</text>
+<text x="477.8" y="738.0" font-size="20" class="b" text-anchor="end">19</text>
+<text x="477.8" y="766.0" font-size="20" class="b" text-anchor="end">20</text>
+<text x="477.8" y="794.0" font-size="20" class="b" text-anchor="end">22</text>
+<text x="477.8" y="822.0" font-size="20" class="b" text-anchor="end">23</text>
+<text x="477.8" y="850.0" font-size="20" class="b" text-anchor="end">24</text>
+<text x="477.8" y="878.0" font-size="20" class="b" text-anchor="end">25</text>
+<text x="477.8" y="906.0" font-size="20" class="b" text-anchor="end">26</text>
+<text x="477.8" y="934.0" font-size="20" class="b" text-anchor="end">28</text>
+<text x="477.8" y="962.0" font-size="20" class="b" text-anchor="end">29</text>
+<text x="477.8" y="990.0" font-size="20" class="b" text-anchor="end">30</text>
+<text x="477.8" y="1018.0" font-size="20" class="b" text-anchor="end">31</text>
+<text x="477.8" y="1046.0" font-size="20" class="b" text-anchor="end">32</text>
+<text x="477.8" y="1074.0" font-size="20" class="b" text-anchor="end">34</text>
+<text x="477.8" y="1102.0" font-size="20" class="b" text-anchor="end">35</text>
+<text x="477.8" y="1130.0" font-size="20" class="b" text-anchor="end">36</text>
+<text x="477.8" y="1158.0" font-size="20" class="b" text-anchor="end">37</text>
+<text x="477.8" y="1186.0" font-size="20" class="b" text-anchor="end">38</text>
+<text x="477.8" y="1214.0" font-size="20" class="b" text-anchor="end">40</text>
+<text x="477.8" y="1242.0" font-size="20" class="b" text-anchor="end">41</text>
+<text x="477.8" y="1270.0" font-size="20" class="b" text-anchor="end">42</text>
+<text x="477.8" y="1298.0" font-size="20" class="b" text-anchor="end">43</text>
+<text x="477.8" y="1326.0" font-size="20" class="b" text-anchor="end">44</text>
+<text x="477.8" y="1354.0" font-size="20" class="b" text-anchor="end">46</text>
+<text x="477.8" y="1382.0" font-size="20" class="b" text-anchor="end">47</text>
+<text x="477.8" y="1410.0" font-size="20" class="b" text-anchor="end">48</text>
+</g></g>
+<text x="484.8" y="290" font-size="15" class="g">public</text>
+<clipPath id="n4"><rect x="644.4" y="270.4" width="21.0" height="25.0"/></clipPath><g clip-path="url(#n4)"><g class="cnt k9x28" transform="translate(0 -252)">
+<text x="662.4" y="290.0" font-size="20" class="b" text-anchor="end">0</text>
+<text x="662.4" y="318.0" font-size="20" class="b" text-anchor="end">1</text>
+<text x="662.4" y="346.0" font-size="20" class="b" text-anchor="end">2</text>
+<text x="662.4" y="374.0" font-size="20" class="b" text-anchor="end">3</text>
+<text x="662.4" y="402.0" font-size="20" class="b" text-anchor="end">4</text>
+<text x="662.4" y="430.0" font-size="20" class="b" text-anchor="end">5</text>
+<text x="662.4" y="458.0" font-size="20" class="b" text-anchor="end">6</text>
+<text x="662.4" y="486.0" font-size="20" class="b" text-anchor="end">7</text>
+<text x="662.4" y="514.0" font-size="20" class="b" text-anchor="end">8</text>
+<text x="662.4" y="542.0" font-size="20" class="b" text-anchor="end">9</text>
+</g></g>
+<text x="669.4" y="290" font-size="15" class="g">forked to learn</text>
+<text x="8" y="356" font-size="22" class="b">Languages</text><text x="360" y="356" font-size="22" class="b">Topics</text>
+<clipPath id="c5"><rect x="4" y="370" width="340" height="370" rx="24"/></clipPath><g clip-path="url(#c5)"><use href="#glow"/></g>
+<rect x="4" y="370" width="340" height="370" rx="24" fill="url(#glass)"/>
+<rect x="4.75" y="370.75" width="338.5" height="368.5" rx="23.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="6" y="372" width="336" height="366" rx="22" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<clipPath id="n6"><rect x="17.2" y="384.3" width="27.0" height="17.5"/></clipPath><g clip-path="url(#n6)"><g class="cnt k41x20" transform="translate(0 -800)">
+<text x="41.2" y="398.0" font-size="14" class="s" text-anchor="end">0</text>
+<text x="41.2" y="418.0" font-size="14" class="s" text-anchor="end">1</text>
+<text x="41.2" y="438.0" font-size="14" class="s" text-anchor="end">2</text>
+<text x="41.2" y="458.0" font-size="14" class="s" text-anchor="end">3</text>
+<text x="41.2" y="478.0" font-size="14" class="s" text-anchor="end">4</text>
+<text x="41.2" y="498.0" font-size="14" class="s" text-anchor="end">5</text>
+<text x="41.2" y="518.0" font-size="14" class="s" text-anchor="end">6</text>
+<text x="41.2" y="538.0" font-size="14" class="s" text-anchor="end">7</text>
+<text x="41.2" y="558.0" font-size="14" class="s" text-anchor="end">8</text>
+<text x="41.2" y="578.0" font-size="14" class="s" text-anchor="end">9</text>
+<text x="41.2" y="598.0" font-size="14" class="s" text-anchor="end">10</text>
+<text x="41.2" y="618.0" font-size="14" class="s" text-anchor="end">11</text>
+<text x="41.2" y="638.0" font-size="14" class="s" text-anchor="end">12</text>
+<text x="41.2" y="658.0" font-size="14" class="s" text-anchor="end">13</text>
+<text x="41.2" y="678.0" font-size="14" class="s" text-anchor="end">14</text>
+<text x="41.2" y="698.0" font-size="14" class="s" text-anchor="end">15</text>
+<text x="41.2" y="718.0" font-size="14" class="s" text-anchor="end">16</text>
+<text x="41.2" y="738.0" font-size="14" class="s" text-anchor="end">17</text>
+<text x="41.2" y="758.0" font-size="14" class="s" text-anchor="end">18</text>
+<text x="41.2" y="778.0" font-size="14" class="s" text-anchor="end">19</text>
+<text x="41.2" y="798.0" font-size="14" class="s" text-anchor="end">20</text>
+<text x="41.2" y="818.0" font-size="14" class="s" text-anchor="end">22</text>
+<text x="41.2" y="838.0" font-size="14" class="s" text-anchor="end">23</text>
+<text x="41.2" y="858.0" font-size="14" class="s" text-anchor="end">24</text>
+<text x="41.2" y="878.0" font-size="14" class="s" text-anchor="end">25</text>
+<text x="41.2" y="898.0" font-size="14" class="s" text-anchor="end">26</text>
+<text x="41.2" y="918.0" font-size="14" class="s" text-anchor="end">27</text>
+<text x="41.2" y="938.0" font-size="14" class="s" text-anchor="end">28</text>
+<text x="41.2" y="958.0" font-size="14" class="s" text-anchor="end">29</text>
+<text x="41.2" y="978.0" font-size="14" class="s" text-anchor="end">30</text>
+<text x="41.2" y="998.0" font-size="14" class="s" text-anchor="end">31</text>
+<text x="41.2" y="1018.0" font-size="14" class="s" text-anchor="end">32</text>
+<text x="41.2" y="1038.0" font-size="14" class="s" text-anchor="end">33</text>
+<text x="41.2" y="1058.0" font-size="14" class="s" text-anchor="end">34</text>
+<text x="41.2" y="1078.0" font-size="14" class="s" text-anchor="end">35</text>
+<text x="41.2" y="1098.0" font-size="14" class="s" text-anchor="end">36</text>
+<text x="41.2" y="1118.0" font-size="14" class="s" text-anchor="end">37</text>
+<text x="41.2" y="1138.0" font-size="14" class="s" text-anchor="end">38</text>
+<text x="41.2" y="1158.0" font-size="14" class="s" text-anchor="end">39</text>
+<text x="41.2" y="1178.0" font-size="14" class="s" text-anchor="end">40</text>
+<text x="41.2" y="1198.0" font-size="14" class="s" text-anchor="end">41</text>
+</g></g>
+<text x="46.2" y="398" font-size="14" class="g">code projects</text>
+<circle cx="188" cy="570" r="136" stroke="#007AFF" stroke-opacity="0.2" stroke-dasharray="640.9 854.5" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="136" stroke="#007AFF" stroke-dasharray="640.9 854.5" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n7"><rect x="153.5" y="425.8" width="25.5" height="16.2"/></clipPath><g clip-path="url(#n7)"><g class="cnt k12x18" transform="translate(0 -216)">
+<text x="176.0" y="438.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">0</text>
+<text x="176.0" y="456.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">1</text>
+<text x="176.0" y="474.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">2</text>
+<text x="176.0" y="492.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">3</text>
+<text x="176.0" y="510.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">4</text>
+<text x="176.0" y="528.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">5</text>
+<text x="176.0" y="546.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">6</text>
+<text x="176.0" y="564.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">7</text>
+<text x="176.0" y="582.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">8</text>
+<text x="176.0" y="600.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">9</text>
+<text x="176.0" y="618.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">10</text>
+<text x="176.0" y="636.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">11</text>
+<text x="176.0" y="654.5" font-size="13" class="b" text-anchor="end" style="fill:#007AFF">12</text>
+</g></g>
+<text x="154.2" y="438.5" font-size="13" class="s" text-anchor="end">Python</text>
+<circle cx="188" cy="570" r="121" stroke="#00A6A6" stroke-opacity="0.2" stroke-dasharray="570.2 760.3" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="121" stroke="#00A6A6" stroke-dasharray="475.2 760.3" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n8"><rect x="153.5" y="440.8" width="25.5" height="16.2"/></clipPath><g clip-path="url(#n8)"><g class="cnt k10x18" transform="translate(0 -180)">
+<text x="176.0" y="453.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">0</text>
+<text x="176.0" y="471.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">1</text>
+<text x="176.0" y="489.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">2</text>
+<text x="176.0" y="507.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">3</text>
+<text x="176.0" y="525.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">4</text>
+<text x="176.0" y="543.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">5</text>
+<text x="176.0" y="561.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">6</text>
+<text x="176.0" y="579.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">7</text>
+<text x="176.0" y="597.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">8</text>
+<text x="176.0" y="615.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">9</text>
+<text x="176.0" y="633.5" font-size="13" class="b" text-anchor="end" style="fill:#00A6A6">10</text>
+</g></g>
+<text x="154.2" y="453.5" font-size="13" class="s" text-anchor="end">C</text>
+<circle cx="188" cy="570" r="106" stroke="#FF9500" stroke-opacity="0.2" stroke-dasharray="499.5 666.0" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="106" stroke="#FF9500" stroke-dasharray="166.5 666.0" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n9"><rect x="163.2" y="455.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n9)"><g class="cnt k4x18" transform="translate(0 -72)">
+<text x="176.0" y="468.5" font-size="13" class="b" text-anchor="end" style="fill:#FF9500">0</text>
+<text x="176.0" y="486.5" font-size="13" class="b" text-anchor="end" style="fill:#FF9500">1</text>
+<text x="176.0" y="504.5" font-size="13" class="b" text-anchor="end" style="fill:#FF9500">2</text>
+<text x="176.0" y="522.5" font-size="13" class="b" text-anchor="end" style="fill:#FF9500">3</text>
+<text x="176.0" y="540.5" font-size="13" class="b" text-anchor="end" style="fill:#FF9500">4</text>
+</g></g>
+<text x="162.6" y="468.5" font-size="13" class="s" text-anchor="end">Java</text>
+<circle cx="188" cy="570" r="91" stroke="#34C759" stroke-opacity="0.2" stroke-dasharray="428.8 571.8" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="91" stroke="#34C759" stroke-dasharray="107.2 571.8" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n10"><rect x="163.2" y="470.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n10)"><g class="cnt k3x18" transform="translate(0 -54)">
+<text x="176.0" y="483.5" font-size="13" class="b" text-anchor="end" style="fill:#34C759">0</text>
+<text x="176.0" y="501.5" font-size="13" class="b" text-anchor="end" style="fill:#34C759">1</text>
+<text x="176.0" y="519.5" font-size="13" class="b" text-anchor="end" style="fill:#34C759">2</text>
+<text x="176.0" y="537.5" font-size="13" class="b" text-anchor="end" style="fill:#34C759">3</text>
+</g></g>
+<text x="162.6" y="483.5" font-size="13" class="s" text-anchor="end">COBOL</text>
+<circle cx="188" cy="570" r="76" stroke="#FF3B30" stroke-opacity="0.2" stroke-dasharray="358.1 477.5" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="76" stroke="#FF3B30" stroke-dasharray="89.5 477.5" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n11"><rect x="163.2" y="485.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n11)"><g class="cnt k3x18" transform="translate(0 -54)">
+<text x="176.0" y="498.5" font-size="13" class="b" text-anchor="end" style="fill:#FF3B30">0</text>
+<text x="176.0" y="516.5" font-size="13" class="b" text-anchor="end" style="fill:#FF3B30">1</text>
+<text x="176.0" y="534.5" font-size="13" class="b" text-anchor="end" style="fill:#FF3B30">2</text>
+<text x="176.0" y="552.5" font-size="13" class="b" text-anchor="end" style="fill:#FF3B30">3</text>
+</g></g>
+<text x="162.6" y="498.5" font-size="13" class="s" text-anchor="end">C++</text>
+<circle cx="188" cy="570" r="61" stroke="#30D158" stroke-opacity="0.2" stroke-dasharray="287.5 383.3" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="61" stroke="#30D158" stroke-dasharray="47.9 383.3" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n12"><rect x="163.2" y="500.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n12)"><g class="cnt k2x18" transform="translate(0 -36)">
+<text x="176.0" y="513.5" font-size="13" class="b" text-anchor="end" style="fill:#30D158">0</text>
+<text x="176.0" y="531.5" font-size="13" class="b" text-anchor="end" style="fill:#30D158">1</text>
+<text x="176.0" y="549.5" font-size="13" class="b" text-anchor="end" style="fill:#30D158">2</text>
+</g></g>
+<text x="162.6" y="513.5" font-size="13" class="s" text-anchor="end">Shell</text>
+<circle cx="188" cy="570" r="46" stroke="#8E8E93" stroke-opacity="0.2" stroke-dasharray="216.8 289.0" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="46" stroke="#8E8E93" stroke-dasharray="18.1 289.0" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n13"><rect x="163.2" y="515.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n13)"><g class="cnt k1x18" transform="translate(0 -18)">
+<text x="176.0" y="528.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">0</text>
+<text x="176.0" y="546.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">1</text>
+</g></g>
+<text x="162.6" y="528.5" font-size="13" class="s" text-anchor="end">Assembly</text>
+<circle cx="188" cy="570" r="31" stroke="#8E8E93" stroke-opacity="0.2" stroke-dasharray="146.1 194.8" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle class="rise ring" cx="188" cy="570" r="31" stroke="#8E8E93" stroke-dasharray="73.0 194.8" transform="rotate(-90 188 570)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<clipPath id="n14"><rect x="163.2" y="530.8" width="15.8" height="16.2"/></clipPath><g clip-path="url(#n14)"><g class="cnt k6x18" transform="translate(0 -108)">
+<text x="176.0" y="543.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">0</text>
+<text x="176.0" y="561.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">1</text>
+<text x="176.0" y="579.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">2</text>
+<text x="176.0" y="597.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">3</text>
+<text x="176.0" y="615.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">4</text>
+<text x="176.0" y="633.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">5</text>
+<text x="176.0" y="651.5" font-size="13" class="b" text-anchor="end" style="fill:#8E8E93">6</text>
+</g></g>
+<text x="162.6" y="543.5" font-size="13" class="s" text-anchor="end">Other</text>
+<clipPath id="c15"><rect x="356" y="370" width="520" height="370" rx="24"/></clipPath><g clip-path="url(#c15)"><use href="#glow"/></g>
+<rect x="356" y="370" width="520" height="370" rx="24" fill="url(#glass)"/>
+<rect x="356.75" y="370.75" width="518.5" height="368.5" rx="23.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="358" y="372" width="516" height="366" rx="22" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<rect x="376" y="387" width="12" height="12" rx="3.5" fill="#9198A1"/><text x="394" y="398" font-size="13" class="g">mine</text>
+<rect x="440" y="387" width="12" height="12" rx="3.5" fill="#9198A1" fill-opacity=".35"/><text x="458" y="398" font-size="13" class="g">forked to learn</text>
+<linearGradient id="col0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3B30"/><stop offset="1" stop-color="#FF3B30" stop-opacity=".6"/></linearGradient>
+<clipPath id="p0"><rect x="377.0" y="596.0" width="28.0" height="70.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p0)">
+<rect x="377.0" y="596.0" width="28.0" height="46.7" fill="#FF3B30" fill-opacity=".30"/><rect x="377.0" y="642.7" width="28.0" height="23.3" fill="url(#col0)"/>
+<rect x="382.0" y="603.0" width="4" height="50.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l0">
+<clipPath id="n16"><rect x="381.6" y="570.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n16)"><g class="cnt k6x24" transform="translate(0 -144)">
+<text x="391.0" y="587.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="391.0" y="611.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="391.0" y="635.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="391.0" y="659.0" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="391.0" y="683.0" font-size="17" class="b" text-anchor="middle">4</text>
+<text x="391.0" y="707.0" font-size="17" class="b" text-anchor="middle">5</text>
+<text x="391.0" y="731.0" font-size="17" class="b" text-anchor="middle">6</text>
+</g></g>
+</g>
+<g transform="translate(376.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#FF3B30"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9l11 4v8c0 7-5 12-11 14-6-2-11-7-11-14v-8z"/></g></g>
+<text x="391.0" y="726" font-size="11" class="s" text-anchor="middle">Security</text>
+<linearGradient id="col1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007AFF"/><stop offset="1" stop-color="#007AFF" stop-opacity=".6"/></linearGradient>
+<clipPath id="p1"><rect x="427.0" y="584.3" width="28.0" height="81.7" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p1)">
+<rect x="427.0" y="584.3" width="28.0" height="0.0" fill="#007AFF" fill-opacity=".30"/><rect x="427.0" y="584.3" width="28.0" height="81.7" fill="url(#col1)"/>
+<rect x="432.0" y="591.3" width="4" height="61.7" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l1">
+<clipPath id="n17"><rect x="431.6" y="558.7" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n17)"><g class="cnt k7x24" transform="translate(0 -168)">
+<text x="441.0" y="575.3" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="441.0" y="599.3" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="441.0" y="623.3" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="441.0" y="647.3" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="441.0" y="671.3" font-size="17" class="b" text-anchor="middle">4</text>
+<text x="441.0" y="695.3" font-size="17" class="b" text-anchor="middle">5</text>
+<text x="441.0" y="719.3" font-size="17" class="b" text-anchor="middle">6</text>
+<text x="441.0" y="743.3" font-size="17" class="b" text-anchor="middle">7</text>
+</g></g>
+</g>
+<g transform="translate(426.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#007AFF"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13L12 31M22 13l10 18M12 31h20" fill="none"/><circle cx="22" cy="13" r="4.5"/><circle cx="12" cy="31" r="4.5"/><circle cx="32" cy="31" r="4.5"/></g></g>
+<text x="441.0" y="726" font-size="11" class="s" text-anchor="middle">Network</text>
+<linearGradient id="col2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34C759"/><stop offset="1" stop-color="#34C759" stop-opacity=".6"/></linearGradient>
+<clipPath id="p2"><rect x="477.0" y="619.3" width="28.0" height="46.7" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p2)">
+<rect x="477.0" y="619.3" width="28.0" height="35.0" fill="#34C759" fill-opacity=".30"/><rect x="477.0" y="654.3" width="28.0" height="11.7" fill="url(#col2)"/>
+<rect x="482.0" y="626.3" width="4" height="26.7" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l2">
+<clipPath id="n18"><rect x="481.6" y="593.7" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n18)"><g class="cnt k4x24" transform="translate(0 -96)">
+<text x="491.0" y="610.3" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="491.0" y="634.3" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="491.0" y="658.3" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="491.0" y="682.3" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="491.0" y="706.3" font-size="17" class="b" text-anchor="middle">4</text>
+</g></g>
+</g>
+<g transform="translate(476.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#34C759"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="20" width="20" height="15" rx="3"/><path d="M16 20v-4a6 6 0 0112 0v4" fill="none"/></g></g>
+<text x="491.0" y="726" font-size="11" class="s" text-anchor="middle">VPN</text>
+<linearGradient id="col3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BF5AF2"/><stop offset="1" stop-color="#BF5AF2" stop-opacity=".6"/></linearGradient>
+<clipPath id="p3"><rect x="527.0" y="631.0" width="28.0" height="35.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p3)">
+<rect x="527.0" y="631.0" width="28.0" height="0.0" fill="#BF5AF2" fill-opacity=".30"/><rect x="527.0" y="631.0" width="28.0" height="35.0" fill="url(#col3)"/>
+<rect x="532.0" y="638.0" width="4" height="15.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l3">
+<clipPath id="n19"><rect x="531.6" y="605.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n19)"><g class="cnt k3x24" transform="translate(0 -72)">
+<text x="541.0" y="622.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="541.0" y="646.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="541.0" y="670.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="541.0" y="694.0" font-size="17" class="b" text-anchor="middle">3</text>
+</g></g>
+</g>
+<g transform="translate(526.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#BF5AF2"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z"/></g></g>
+<text x="541.0" y="726" font-size="11" class="s" text-anchor="middle">AI</text>
+<linearGradient id="col4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9500"/><stop offset="1" stop-color="#FF9500" stop-opacity=".6"/></linearGradient>
+<clipPath id="p4"><rect x="577.0" y="631.0" width="28.0" height="35.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p4)">
+<rect x="577.0" y="631.0" width="28.0" height="0.0" fill="#FF9500" fill-opacity=".30"/><rect x="577.0" y="631.0" width="28.0" height="35.0" fill="url(#col4)"/>
+<rect x="582.0" y="638.0" width="4" height="15.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l4">
+<clipPath id="n20"><rect x="581.6" y="605.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n20)"><g class="cnt k3x24" transform="translate(0 -72)">
+<text x="591.0" y="622.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="591.0" y="646.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="591.0" y="670.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="591.0" y="694.0" font-size="17" class="b" text-anchor="middle">3</text>
+</g></g>
+</g>
+<g transform="translate(576.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#FF9500"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a10 10 0 0118-4m2 8a10 10 0 01-18 4" fill="none"/><path d="M31 9v8h-8M13 35v-8h8" fill="none"/></g></g>
+<text x="591.0" y="726" font-size="11" class="s" text-anchor="middle">Auto</text>
+<linearGradient id="col5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#98989D"/><stop offset="1" stop-color="#98989D" stop-opacity=".6"/></linearGradient>
+<clipPath id="p5"><rect x="627.0" y="456.0" width="28.0" height="210.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p5)">
+<rect x="627.0" y="456.0" width="28.0" height="0.0" fill="#98989D" fill-opacity=".30"/><rect x="627.0" y="456.0" width="28.0" height="210.0" fill="url(#col5)"/>
+<rect x="632.0" y="463.0" width="4" height="190.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l5">
+<clipPath id="n21"><rect x="625.2" y="430.3" width="31.5" height="21.2"/></clipPath><g clip-path="url(#n21)"><g class="cnt k18x24" transform="translate(0 -432)">
+<text x="641.0" y="447.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="641.0" y="471.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="641.0" y="495.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="641.0" y="519.0" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="641.0" y="543.0" font-size="17" class="b" text-anchor="middle">4</text>
+<text x="641.0" y="567.0" font-size="17" class="b" text-anchor="middle">5</text>
+<text x="641.0" y="591.0" font-size="17" class="b" text-anchor="middle">6</text>
+<text x="641.0" y="615.0" font-size="17" class="b" text-anchor="middle">7</text>
+<text x="641.0" y="639.0" font-size="17" class="b" text-anchor="middle">8</text>
+<text x="641.0" y="663.0" font-size="17" class="b" text-anchor="middle">9</text>
+<text x="641.0" y="687.0" font-size="17" class="b" text-anchor="middle">10</text>
+<text x="641.0" y="711.0" font-size="17" class="b" text-anchor="middle">11</text>
+<text x="641.0" y="735.0" font-size="17" class="b" text-anchor="middle">12</text>
+<text x="641.0" y="759.0" font-size="17" class="b" text-anchor="middle">13</text>
+<text x="641.0" y="783.0" font-size="17" class="b" text-anchor="middle">14</text>
+<text x="641.0" y="807.0" font-size="17" class="b" text-anchor="middle">15</text>
+<text x="641.0" y="831.0" font-size="17" class="b" text-anchor="middle">16</text>
+<text x="641.0" y="855.0" font-size="17" class="b" text-anchor="middle">17</text>
+<text x="641.0" y="879.0" font-size="17" class="b" text-anchor="middle">18</text>
+</g></g>
+</g>
+<g transform="translate(626.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#98989D"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="18" height="18" rx="3"/><path d="M18 13V8M26 13V8M18 36v-5M26 36v-5M13 18H8M13 26H8M36 18h-5M36 26h-5" fill="none"/></g></g>
+<text x="641.0" y="726" font-size="11" class="s" text-anchor="middle">Systems</text>
+<linearGradient id="col6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00C7BE"/><stop offset="1" stop-color="#00C7BE" stop-opacity=".6"/></linearGradient>
+<clipPath id="p6"><rect x="677.0" y="596.0" width="28.0" height="70.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p6)">
+<rect x="677.0" y="596.0" width="28.0" height="0.0" fill="#00C7BE" fill-opacity=".30"/><rect x="677.0" y="596.0" width="28.0" height="70.0" fill="url(#col6)"/>
+<rect x="682.0" y="603.0" width="4" height="50.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l6">
+<clipPath id="n22"><rect x="681.6" y="570.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n22)"><g class="cnt k6x24" transform="translate(0 -144)">
+<text x="691.0" y="587.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="691.0" y="611.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="691.0" y="635.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="691.0" y="659.0" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="691.0" y="683.0" font-size="17" class="b" text-anchor="middle">4</text>
+<text x="691.0" y="707.0" font-size="17" class="b" text-anchor="middle">5</text>
+<text x="691.0" y="731.0" font-size="17" class="b" text-anchor="middle">6</text>
+</g></g>
+</g>
+<g transform="translate(676.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#00C7BE"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 15h12c9 0 11 18 5 18-4 0-4-5-7-5h-8c-3 0-3 5-7 5-6 0-4-18 5-18z"/></g></g>
+<text x="691.0" y="726" font-size="11" class="s" text-anchor="middle">Games</text>
+<linearGradient id="col7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#32ADE6"/><stop offset="1" stop-color="#32ADE6" stop-opacity=".6"/></linearGradient>
+<clipPath id="p7"><rect x="727.0" y="561.0" width="28.0" height="105.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p7)">
+<rect x="727.0" y="561.0" width="28.0" height="0.0" fill="#32ADE6" fill-opacity=".30"/><rect x="727.0" y="561.0" width="28.0" height="105.0" fill="url(#col7)"/>
+<rect x="732.0" y="568.0" width="4" height="85.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l7">
+<clipPath id="n23"><rect x="731.6" y="535.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n23)"><g class="cnt k9x24" transform="translate(0 -216)">
+<text x="741.0" y="552.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="741.0" y="576.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="741.0" y="600.0" font-size="17" class="b" text-anchor="middle">2</text>
+<text x="741.0" y="624.0" font-size="17" class="b" text-anchor="middle">3</text>
+<text x="741.0" y="648.0" font-size="17" class="b" text-anchor="middle">4</text>
+<text x="741.0" y="672.0" font-size="17" class="b" text-anchor="middle">5</text>
+<text x="741.0" y="696.0" font-size="17" class="b" text-anchor="middle">6</text>
+<text x="741.0" y="720.0" font-size="17" class="b" text-anchor="middle">7</text>
+<text x="741.0" y="744.0" font-size="17" class="b" text-anchor="middle">8</text>
+<text x="741.0" y="768.0" font-size="17" class="b" text-anchor="middle">9</text>
+</g></g>
+</g>
+<g transform="translate(726.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#32ADE6"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="10" height="10" rx="3"/><rect x="24" y="10" width="10" height="10" rx="3"/><rect x="10" y="24" width="10" height="10" rx="3"/><rect x="24" y="24" width="10" height="10" rx="3"/></g></g>
+<text x="741.0" y="726" font-size="11" class="s" text-anchor="middle">Apps</text>
+<linearGradient id="col8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A2845E"/><stop offset="1" stop-color="#A2845E" stop-opacity=".6"/></linearGradient>
+<clipPath id="p8"><rect x="777.0" y="638.0" width="28.0" height="28.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p8)">
+<rect x="777.0" y="638.0" width="28.0" height="28.0" fill="#A2845E" fill-opacity=".30"/><rect x="777.0" y="666.0" width="28.0" height="0.0" fill="url(#col8)"/>
+<rect x="782.0" y="645.0" width="4" height="8.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l8">
+<clipPath id="n24"><rect x="781.6" y="612.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n24)"><g class="cnt k2x24" transform="translate(0 -48)">
+<text x="791.0" y="629.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="791.0" y="653.0" font-size="17" class="b" text-anchor="middle">1</text>
+<text x="791.0" y="677.0" font-size="17" class="b" text-anchor="middle">2</text>
+</g></g>
+</g>
+<g transform="translate(776.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#A2845E"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12c5-2 9-1 13 2 4-3 8-4 13-2v21c-5-2-9-1-13 2-4-3-8-4-13-2z"/></g></g>
+<text x="791.0" y="726" font-size="11" class="s" text-anchor="middle">Learning</text>
+<linearGradient id="col9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E7681"/><stop offset="1" stop-color="#6E7681" stop-opacity=".6"/></linearGradient>
+<clipPath id="p9"><rect x="827.0" y="638.0" width="28.0" height="28.0" rx="14.0"/></clipPath><g class="rise col"><g clip-path="url(#p9)">
+<rect x="827.0" y="638.0" width="28.0" height="0.0" fill="#6E7681" fill-opacity=".30"/><rect x="827.0" y="638.0" width="28.0" height="28.0" fill="url(#col9)"/>
+<rect x="832.0" y="645.0" width="4" height="8.0" rx="2" fill="#fff" fill-opacity=".35"/></g></g>
+<g class="rise l9">
+<clipPath id="n25"><rect x="831.6" y="612.3" width="18.8" height="21.2"/></clipPath><g clip-path="url(#n25)"><g class="cnt k1x24" transform="translate(0 -24)">
+<text x="841.0" y="629.0" font-size="17" class="b" text-anchor="middle">0</text>
+<text x="841.0" y="653.0" font-size="17" class="b" text-anchor="middle">1</text>
+</g></g>
+</g>
+<g transform="translate(826.0 676) scale(.682)"><rect width="44" height="44" rx="13" fill="#6E7681"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="22" r="3.5"/><circle cx="22" cy="22" r="3.5"/><circle cx="32" cy="22" r="3.5"/></g></g>
+<text x="841.0" y="726" font-size="11" class="s" text-anchor="middle">Other</text>
+<clipPath id="c26"><rect x="4.0" y="756" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c26)"><use href="#glow"/></g>
+<rect x="4.0" y="756" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="4.75" y="756.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="6.0" y="758" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(18.0 770) scale(.82)"><rect width="44" height="44" rx="13" fill="#FF3B30"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9l11 4v8c0 7-5 12-11 14-6-2-11-7-11-14v-8z"/></g></g>
+<clipPath id="n27"><rect x="127.3" y="769.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n27)"><g class="cnt k6x42" transform="translate(0 -252)">
+<text x="152.8" y="799.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="152.8" y="841.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="152.8" y="883.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="152.8" y="925.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="152.8" y="967.0" font-size="30" class="b" text-anchor="end">4</text>
+<text x="152.8" y="1009.0" font-size="30" class="b" text-anchor="end">5</text>
+<text x="152.8" y="1051.0" font-size="30" class="b" text-anchor="end">6</text>
+</g></g>
+<text x="18.0" y="832" font-size="14" class="s">Cybersecurity</text>
+<text x="18.0" y="851" font-size="12" class="g">4 forked to learn</text>
+<clipPath id="c28"><rect x="180.8" y="756" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c28)"><use href="#glow"/></g>
+<rect x="180.8" y="756" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="181.55" y="756.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="182.8" y="758" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(194.8 770) scale(.82)"><rect width="44" height="44" rx="13" fill="#007AFF"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13L12 31M22 13l10 18M12 31h20" fill="none"/><circle cx="22" cy="13" r="4.5"/><circle cx="12" cy="31" r="4.5"/><circle cx="32" cy="31" r="4.5"/></g></g>
+<clipPath id="n29"><rect x="304.1" y="769.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n29)"><g class="cnt k7x42" transform="translate(0 -294)">
+<text x="329.6" y="799.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="329.6" y="841.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="329.6" y="883.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="329.6" y="925.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="329.6" y="967.0" font-size="30" class="b" text-anchor="end">4</text>
+<text x="329.6" y="1009.0" font-size="30" class="b" text-anchor="end">5</text>
+<text x="329.6" y="1051.0" font-size="30" class="b" text-anchor="end">6</text>
+<text x="329.6" y="1093.0" font-size="30" class="b" text-anchor="end">7</text>
+</g></g>
+<text x="194.8" y="832" font-size="14" class="s">Networking</text>
+<text x="194.8" y="851" font-size="12" class="g">all my own</text>
+<clipPath id="c30"><rect x="357.6" y="756" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c30)"><use href="#glow"/></g>
+<rect x="357.6" y="756" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="358.35" y="756.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="359.6" y="758" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(371.6 770) scale(.82)"><rect width="44" height="44" rx="13" fill="#34C759"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="20" width="20" height="15" rx="3"/><path d="M16 20v-4a6 6 0 0112 0v4" fill="none"/></g></g>
+<clipPath id="n31"><rect x="480.9" y="769.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n31)"><g class="cnt k4x42" transform="translate(0 -168)">
+<text x="506.4" y="799.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="506.4" y="841.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="506.4" y="883.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="506.4" y="925.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="506.4" y="967.0" font-size="30" class="b" text-anchor="end">4</text>
+</g></g>
+<text x="371.6" y="832" font-size="14" class="s">VPN &amp; proxies</text>
+<text x="371.6" y="851" font-size="12" class="g">3 forked to learn</text>
+<clipPath id="c32"><rect x="534.4000000000001" y="756" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c32)"><use href="#glow"/></g>
+<rect x="534.4000000000001" y="756" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="535.1500000000001" y="756.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="536.4000000000001" y="758" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(548.4 770) scale(.82)"><rect width="44" height="44" rx="13" fill="#BF5AF2"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z"/></g></g>
+<clipPath id="n33"><rect x="657.7" y="769.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n33)"><g class="cnt k3x42" transform="translate(0 -126)">
+<text x="683.2" y="799.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="683.2" y="841.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="683.2" y="883.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="683.2" y="925.0" font-size="30" class="b" text-anchor="end">3</text>
+</g></g>
+<text x="548.4" y="832" font-size="14" class="s">AI &amp; agents</text>
+<text x="548.4" y="851" font-size="12" class="g">all my own</text>
+<clipPath id="c34"><rect x="711.2" y="756" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c34)"><use href="#glow"/></g>
+<rect x="711.2" y="756" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="711.95" y="756.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="713.2" y="758" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(725.2 770) scale(.82)"><rect width="44" height="44" rx="13" fill="#FF9500"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a10 10 0 0118-4m2 8a10 10 0 01-18 4" fill="none"/><path d="M31 9v8h-8M13 35v-8h8" fill="none"/></g></g>
+<clipPath id="n35"><rect x="834.5" y="769.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n35)"><g class="cnt k3x42" transform="translate(0 -126)">
+<text x="860.0" y="799.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="860.0" y="841.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="860.0" y="883.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="860.0" y="925.0" font-size="30" class="b" text-anchor="end">3</text>
+</g></g>
+<text x="725.2" y="832" font-size="14" class="s">Automation</text>
+<text x="725.2" y="851" font-size="12" class="g">all my own</text>
+<clipPath id="c36"><rect x="4.0" y="876" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c36)"><use href="#glow"/></g>
+<rect x="4.0" y="876" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="4.75" y="876.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="6.0" y="878" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(18.0 890) scale(.82)"><rect width="44" height="44" rx="13" fill="#98989D"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="18" height="18" rx="3"/><path d="M18 13V8M26 13V8M18 36v-5M26 36v-5M13 18H8M13 26H8M36 18h-5M36 26h-5" fill="none"/></g></g>
+<clipPath id="n37"><rect x="104.8" y="889.6" width="51.0" height="37.5"/></clipPath><g clip-path="url(#n37)"><g class="cnt k18x42" transform="translate(0 -756)">
+<text x="152.8" y="919.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="152.8" y="961.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="152.8" y="1003.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="152.8" y="1045.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="152.8" y="1087.0" font-size="30" class="b" text-anchor="end">4</text>
+<text x="152.8" y="1129.0" font-size="30" class="b" text-anchor="end">5</text>
+<text x="152.8" y="1171.0" font-size="30" class="b" text-anchor="end">6</text>
+<text x="152.8" y="1213.0" font-size="30" class="b" text-anchor="end">7</text>
+<text x="152.8" y="1255.0" font-size="30" class="b" text-anchor="end">8</text>
+<text x="152.8" y="1297.0" font-size="30" class="b" text-anchor="end">9</text>
+<text x="152.8" y="1339.0" font-size="30" class="b" text-anchor="end">10</text>
+<text x="152.8" y="1381.0" font-size="30" class="b" text-anchor="end">11</text>
+<text x="152.8" y="1423.0" font-size="30" class="b" text-anchor="end">12</text>
+<text x="152.8" y="1465.0" font-size="30" class="b" text-anchor="end">13</text>
+<text x="152.8" y="1507.0" font-size="30" class="b" text-anchor="end">14</text>
+<text x="152.8" y="1549.0" font-size="30" class="b" text-anchor="end">15</text>
+<text x="152.8" y="1591.0" font-size="30" class="b" text-anchor="end">16</text>
+<text x="152.8" y="1633.0" font-size="30" class="b" text-anchor="end">17</text>
+<text x="152.8" y="1675.0" font-size="30" class="b" text-anchor="end">18</text>
+</g></g>
+<text x="18.0" y="952" font-size="14" class="s" textLength="137" lengthAdjust="spacingAndGlyphs">Systems &amp; algorithms</text>
+<text x="18.0" y="971" font-size="12" class="g">all my own</text>
+<clipPath id="c38"><rect x="180.8" y="876" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c38)"><use href="#glow"/></g>
+<rect x="180.8" y="876" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="181.55" y="876.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="182.8" y="878" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(194.8 890) scale(.82)"><rect width="44" height="44" rx="13" fill="#00C7BE"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 15h12c9 0 11 18 5 18-4 0-4-5-7-5h-8c-3 0-3 5-7 5-6 0-4-18 5-18z"/></g></g>
+<clipPath id="n39"><rect x="304.1" y="889.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n39)"><g class="cnt k6x42" transform="translate(0 -252)">
+<text x="329.6" y="919.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="329.6" y="961.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="329.6" y="1003.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="329.6" y="1045.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="329.6" y="1087.0" font-size="30" class="b" text-anchor="end">4</text>
+<text x="329.6" y="1129.0" font-size="30" class="b" text-anchor="end">5</text>
+<text x="329.6" y="1171.0" font-size="30" class="b" text-anchor="end">6</text>
+</g></g>
+<text x="194.8" y="952" font-size="14" class="s">Games</text>
+<text x="194.8" y="971" font-size="12" class="g">all my own</text>
+<clipPath id="c40"><rect x="357.6" y="876" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c40)"><use href="#glow"/></g>
+<rect x="357.6" y="876" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="358.35" y="876.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="359.6" y="878" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(371.6 890) scale(.82)"><rect width="44" height="44" rx="13" fill="#32ADE6"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="10" height="10" rx="3"/><rect x="24" y="10" width="10" height="10" rx="3"/><rect x="10" y="24" width="10" height="10" rx="3"/><rect x="24" y="24" width="10" height="10" rx="3"/></g></g>
+<clipPath id="n41"><rect x="480.9" y="889.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n41)"><g class="cnt k9x42" transform="translate(0 -378)">
+<text x="506.4" y="919.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="506.4" y="961.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="506.4" y="1003.0" font-size="30" class="b" text-anchor="end">2</text>
+<text x="506.4" y="1045.0" font-size="30" class="b" text-anchor="end">3</text>
+<text x="506.4" y="1087.0" font-size="30" class="b" text-anchor="end">4</text>
+<text x="506.4" y="1129.0" font-size="30" class="b" text-anchor="end">5</text>
+<text x="506.4" y="1171.0" font-size="30" class="b" text-anchor="end">6</text>
+<text x="506.4" y="1213.0" font-size="30" class="b" text-anchor="end">7</text>
+<text x="506.4" y="1255.0" font-size="30" class="b" text-anchor="end">8</text>
+<text x="506.4" y="1297.0" font-size="30" class="b" text-anchor="end">9</text>
+</g></g>
+<text x="371.6" y="952" font-size="14" class="s">Apps &amp; web</text>
+<text x="371.6" y="971" font-size="12" class="g">all my own</text>
+<clipPath id="c42"><rect x="534.4000000000001" y="876" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c42)"><use href="#glow"/></g>
+<rect x="534.4000000000001" y="876" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="535.1500000000001" y="876.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="536.4000000000001" y="878" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(548.4 890) scale(.82)"><rect width="44" height="44" rx="13" fill="#A2845E"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12c5-2 9-1 13 2 4-3 8-4 13-2v21c-5-2-9-1-13 2-4-3-8-4-13-2z"/></g></g>
+<clipPath id="n43"><rect x="657.7" y="889.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n43)"><g class="cnt k2x42" transform="translate(0 -84)">
+<text x="683.2" y="919.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="683.2" y="961.0" font-size="30" class="b" text-anchor="end">1</text>
+<text x="683.2" y="1003.0" font-size="30" class="b" text-anchor="end">2</text>
+</g></g>
+<text x="548.4" y="952" font-size="14" class="s">Learning</text>
+<text x="548.4" y="971" font-size="12" class="g">2 forked to learn</text>
+<clipPath id="c44"><rect x="711.2" y="876" width="164.8" height="108" rx="22"/></clipPath><g clip-path="url(#c44)"><use href="#glow"/></g>
+<rect x="711.2" y="876" width="164.8" height="108" rx="22" fill="url(#glass)"/>
+<rect x="711.95" y="876.75" width="163.3" height="106.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="713.2" y="878" width="160.8" height="104" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>
+<g transform="translate(725.2 890) scale(.82)"><rect width="44" height="44" rx="13" fill="#6E7681"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="22" r="3.5"/><circle cx="22" cy="22" r="3.5"/><circle cx="32" cy="22" r="3.5"/></g></g>
+<clipPath id="n45"><rect x="834.5" y="889.6" width="28.5" height="37.5"/></clipPath><g clip-path="url(#n45)"><g class="cnt k1x42" transform="translate(0 -42)">
+<text x="860.0" y="919.0" font-size="30" class="b" text-anchor="end">0</text>
+<text x="860.0" y="961.0" font-size="30" class="b" text-anchor="end">1</text>
+</g></g>
+<text x="725.2" y="952" font-size="14" class="s">Other</text>
+<text x="725.2" y="971" font-size="12" class="g">all my own</text>
+</svg>
