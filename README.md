@@ -1,16 +1,40 @@
+## My GitHub
 
-## My Coding Languages
+GitHub is not just a place to publish code. It is a place to read and learn.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=POuria25&layout=pie) 
+<p align="center">
+  <img src="assets/stats.svg" alt="Pouria Katouzian: 58 repositories, 11 private, 47 public" width="100%">
+</p>
 
-## Projects by Language
+## Code Projects by Language
 
-| Language   |   Total Projects |   Public |   Private |
-|:-----------|-----------------:|---------:|----------:|
-| Python     |                6 |        6 |         0 |
-| COBOL      |                2 |        2 |         0 |
-| C          |                6 |        6 |         0 |
-| JavaScript |                1 |        1 |         0 |
-| C++        |                3 |        2 |         1 |
-| Java       |                4 |        4 |         0 |
-| Go         |                1 |        0 |         1 |
+| Language | Projects |
+|:--|--:|
+| Python | 12 |
+| C | 10 |
+| Java | 4 |
+| COBOL | 3 |
+| C++ | 3 |
+| Shell | 2 |
+| Assembly | 1 |
+| JavaScript | 1 |
+| TeX | 1 |
+| Go | 1 |
+| PowerShell | 1 |
+| Dockerfile | 1 |
+| HTML | 1 |
+
+## Repositories by Topic
+
+| Topic | Repositories | Forked to learn |
+|:--|--:|--:|
+| Cybersecurity | 6 | 4 |
+| Networking | 7 | 0 |
+| VPN & proxies | 4 | 3 |
+| AI & agents | 3 | 0 |
+| Automation | 3 | 0 |
+| Systems & algorithms | 12 | 0 |
+| Games | 6 | 0 |
+| Apps & web | 9 | 0 |
+| Learning | 2 | 2 |
+| Other | 6 | 0 |
