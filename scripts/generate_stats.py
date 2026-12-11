@@ -30,18 +30,12 @@ NOTES = {"PostgreSQL", "Ngnix-", "SEO_Zero_to_Hero", "TradingView_indicator", "S
          "Network-Engineering-Pouria-Katouzian-s-Exam-Trainer", "About", USER}   # not counted as code projects
 LANG = {"OS-Project-2": "C"}                                                    # code is inside an archive
 
-LANG_COLOR = {"Python": "#007AFF", "C": "#00A6A6", "C++": "#FF3B30", "Java": "#FF9500", "JavaScript": "#FFCC00", "COBOL": "#34C759",
-    "Go": "#32ADE6", "Assembly": "#8E8E93", "TypeScript": "#0A5BD3", "HTML": "#A2845E", "Dart": "#0F766E", "Rust": "#8B4513", "Shell": "#30D158", "Solidity": "#636366"}
-TOPIC_STYLE = {SEC: ("#FF3B30", '<path d="M22 9l11 4v8c0 7-5 12-11 14-6-2-11-7-11-14v-8z"/>'),
-    NET: ("#007AFF", '<path d="M22 13L12 31M22 13l10 18M12 31h20" fill="none"/><circle cx="22" cy="13" r="4.5"/><circle cx="12" cy="31" r="4.5"/><circle cx="32" cy="31" r="4.5"/>'),
-    VPN: ("#34C759", '<rect x="12" y="20" width="20" height="15" rx="3"/><path d="M16 20v-4a6 6 0 0112 0v4" fill="none"/>'),
-    AI: ("#1D1D1F", '<path d="M22 8c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z"/>'),
-    FLOW: ("#FF9500", '<path d="M12 20a10 10 0 0118-4m2 8a10 10 0 01-18 4" fill="none"/><path d="M31 9v8h-8M13 35v-8h8" fill="none"/>'),
-    SYS: ("#636366", '<rect x="13" y="13" width="18" height="18" rx="3"/><path d="M18 13V8M26 13V8M18 36v-5M26 36v-5M13 18H8M13 26H8M36 18h-5M36 26h-5" fill="none"/>'),
-    GAME: ("#00C7BE", '<path d="M16 15h12c9 0 11 18 5 18-4 0-4-5-7-5h-8c-3 0-3 5-7 5-6 0-4-18 5-18z"/>'),
-    APP: ("#32ADE6", '<rect x="10" y="10" width="10" height="10" rx="3"/><rect x="24" y="10" width="10" height="10" rx="3"/><rect x="10" y="24" width="10" height="10" rx="3"/><rect x="24" y="24" width="10" height="10" rx="3"/>'),
-    LEARN: ("#A2845E", '<path d="M9 12c5-2 9-1 13 2 4-3 8-4 13-2v21c-5-2-9-1-13 2-4-3-8-4-13-2z"/>'),
-    OTHER: ("#8E8E93", '<circle cx="12" cy="22" r="3.5"/><circle cx="22" cy="22" r="3.5"/><circle cx="32" cy="22" r="3.5"/>')}
+ORDER = (SEC, NET, VPN, AI, FLOW, SYS, GAME, APP, LEARN, OTHER)
+TAG = {SEC: "sec", NET: "net", VPN: "vpn", AI: "ai", FLOW: "auto", SYS: "sys", GAME: "game", APP: "app", LEARN: "learn", OTHER: "misc"}
+# GitHub sometimes guesses a project's language wrong. Add one of these topics to the repo to set it yourself.
+LANG_TAGS = {"lang-javascript": "JavaScript", "lang-typescript": "TypeScript", "lang-python": "Python", "lang-java": "Java",
+             "lang-c": "C", "lang-cpp": "C++", "lang-go": "Go", "lang-cobol": "COBOL"}
+ALWAYS = ("JavaScript", "n8n", "Go", "Assembly")   # never folded into "Other" on the chart
 
 def topic_of(r):
     if r["name"] in TOPIC: return TOPIC[r["name"]]
@@ -69,19 +63,23 @@ def load(path):
             for r in found if r["owner"]["login"].lower() == USER.lower()]
 
 NAME = "Pouria Katouzian"
-SHORT = {SEC: "Security", NET: "Network", VPN: "VPN", AI: "AI", FLOW: "Auto", SYS: "Systems", GAME: "Games", APP: "Apps", LEARN: "Learning", OTHER: "Other"}
 MONO = 'SFMono-Regular,Menlo,Consolas,"Cascadia Mono","DejaVu Sans Mono",monospace'
 RAW = f"https://raw.githubusercontent.com/{USER}/About/main/assets"   # both READMEs load the images from here
 START, DUR = 2.0, 2.0   # seconds: the numbers start rising after the terminal has answered
 
-# The page behind the image stays transparent, so it always has GitHub's own background colour
+# The page behind the image stays transparent, so it always has GitHub's own background colour.
+# One accent only: the green of the terminal. The language rings go from its brightest to its dimmest shade.
 THEMES = {
-    "light": dict(text="#1F2328", muted="#59636E", own="#1D1D1F", blob=.13, track=.13, glass=(.65, .40, .55), colors={},
+    "light": dict(text="#1F2328", muted="#59636E", own="#24292F", accent="#1A7F37", ramp=("#0B4A1B", "#6DB47E"), other="#8C959F",
+                  blob=.09, track=.12, glass=(.65, .40, .55),
                   rim=(("#C9D1DE", 1), ("#E9EDF4", 1), ("#B8C3D4", 1)), shine=("#fff", 1, .2, 1), shadow=.10),
-    "dark": dict(text="#F0F6FC", muted="#9198A1", own="#E6EDF3", blob=.17, track=.20, glass=(.085, .030, .055),
-                 colors={AI: "#BF5AF2", SYS: "#98989D", OTHER: "#6E7681"},
+    "dark": dict(text="#F0F6FC", muted="#9198A1", own="#E6EDF3", accent="#2BD966", ramp=("#39FF6A", "#2E8B57"), other="#6E7681",
+                 blob=.13, track=.14, glass=(.085, .030, .055),
                  rim=(("#fff", .24), ("#fff", .08), ("#fff", .18)), shine=("#fff", .22, 0, .10), shadow=0),
 }
+
+def mix(a, b, f):
+    return "#%02X%02X%02X" % tuple(round(int(a[i:i+2], 16) * (1 - f) + int(b[i:i+2], 16) * f) for i in (1, 3, 5))
 
 def terminal(a, css):
     """Black banner: types whoami once when the page opens, prints the name, then waits with a blinking cursor."""
@@ -110,17 +108,24 @@ def terminal(a, css):
 def build(repos, theme):
     th = THEMES[theme]
     total = len(repos); private = sum(r["isPrivate"] for r in repos); public = total - private; forks = sum(r["isFork"] for r in repos)
-    langs = collections.Counter()
+    langs = collections.Counter(); code = 0
     for r in repos:
         if r["isFork"] or r["name"] in NOTES: continue
-        name = LANG.get(r["name"]) or (r.get("primaryLanguage") or {}).get("name")
+        tags = [x["name"] for x in (r.get("repositoryTopics") or [])]
+        name = next((LANG_TAGS[x] for x in tags if x in LANG_TAGS), None) or LANG.get(r["name"]) or (r.get("primaryLanguage") or {}).get("name")
+        n8n = "n8n" in f'{r["name"]} {r.get("description") or ""} {" ".join(tags)}'.lower()   # a tool, shown beside the languages
         if name: langs[name] += 1
-    langs = langs.most_common(); code = sum(n for _, n in langs)
-    rings = langs if len(langs) <= 8 else langs[:7] + [("Other", sum(n for _, n in langs[7:]))]
+        if n8n: langs["n8n"] += 1
+        if name or n8n: code += 1
+    langs = langs.most_common(); rings = langs
+    if len(langs) > 11:
+        keep = [k for k, _ in langs if k in ALWAYS]
+        keep += [k for k, _ in langs if k not in ALWAYS][:10 - len(keep)]
+        rings = [(k, v) for k, v in langs if k in keep] + [("Other", sum(v for k, v in langs if k not in keep))]
     count = collections.Counter(topic_of(r) for r in repos); forked = collections.Counter(topic_of(r) for r in repos if r["isFork"])
-    topics = [(t, count[t], forked[t]) for t in TOPIC_STYLE if count[t]]
+    topics = [(t, count[t], forked[t]) for t in ORDER if count[t]]
     today = datetime.date.today().strftime("%d %B %Y").lstrip("0")
-    color = lambda t: th["colors"].get(t, TOPIC_STYLE[t][0])
+    accent = th["accent"]
 
     W = 880; H = 756 + math.ceil(len(topics) / 5) * 120
     css = [f'text{{font-family:-apple-system,"SF Pro Display",Inter,"Segoe UI",Roboto,sans-serif;fill:{th["text"]}}}.g{{fill:{th["muted"]}}}.b{{font-weight:700}}.s{{font-weight:600}}',
@@ -164,60 +169,65 @@ def build(repos, theme):
     counter(32, 272, total, 52)
     a('<text x="33" y="298" font-size="15" class="g">repositories</text>')
     bx, bw = 220, 628; pw = bw * private / total if total else 0
-    a(f'<clipPath id="split"><rect x="{bx}" y="236" width="{bw}" height="18" rx="9"/></clipPath><rect x="{bx}" y="236" width="{bw}" height="18" rx="9" fill="{th["muted"]}" fill-opacity="{th["track"]}"/>')
-    a(f'<g clip-path="url(#split)"><g class="rise bar"><rect x="{bx}" y="236" width="{bw}" height="18" fill="#32ADE6"/><rect x="{bx}" y="236" width="{pw:.1f}" height="18" fill="{th["own"]}"/></g></g>')
-    for x, dot, n, label in ((bx, th["own"], private, "private"), (bx + 215, "#32ADE6", public, "public"), (bx + 430, None, forks, "forked to learn")):
-        if dot: a(f'<circle cx="{x+6}" cy="283" r="6" fill="{dot}"/>')
+    a(f'<clipPath id="split"><rect x="{bx}" y="236" width="{bw}" height="18" rx="3"/></clipPath><rect x="{bx}" y="236" width="{bw}" height="18" rx="3" fill="{th["muted"]}" fill-opacity="{th["track"]}"/>')
+    a(f'<g clip-path="url(#split)"><g class="rise bar"><rect x="{bx}" y="236" width="{bw}" height="18" fill="{accent}"/><rect x="{bx}" y="236" width="{pw:.1f}" height="18" fill="{th["own"]}"/></g></g>')
+    for x, dot, n, label in ((bx, th["own"], private, "private"), (bx + 215, accent, public, "public"), (bx + 430, None, forks, "forked to learn")):
+        if dot: a(f'<rect x="{x}" y="277" width="11" height="11" rx="2" fill="{dot}"/>')
         end = x + (18 if dot else 0) + len(str(n)) * 12.4
         counter(end, 290, n, 20, "end")
         a(f'<text x="{end+7:.1f}" y="290" font-size="15" class="g">{label}</text>')
 
-    # one chart for languages: concentric rings, longest = most projects
-    a('<text x="8" y="356" font-size="22" class="b">Languages</text><text x="360" y="356" font-size="22" class="b">Topics</text>')
+    # one chart for languages and tools: concentric rings, longest = most projects
+    a('<text x="8" y="356" font-size="22" class="b">Languages &amp; tools</text><text x="360" y="356" font-size="22" class="b">Topics</text>')
     card(4, 370, 340, 370)
     end = 24 + len(str(code)) * 8.6
     counter(end, 398, code, 14, "end", "s")
     a(f'<text x="{end+5:.1f}" y="398" font-size="14" class="g">code projects</text>')
-    cx, cy, top = 188, 570, max((n for _, n in rings), default=1)
+    cx, cy, top = 188, 574, max((n for _, n in rings), default=1)
+    gap = min(15, 120 / max(len(rings) - 1, 1)); font = min(13, round(gap - .5, 1))
     for i, (name, n) in enumerate(rings):
-        r = 136 - i * 15; C = 2 * math.pi * r; col = LANG_COLOR.get(name, "#8E8E93")
-        turn = f'transform="rotate(-90 {cx} {cy})" stroke-width="10" stroke-linecap="round" fill="none"'
-        a(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke="{col}" stroke-opacity="{th["track"]}" stroke-dasharray="{.75*C:.1f} {C:.1f}" {turn}/>')
-        a(f'<circle class="rise ring" cx="{cx}" cy="{cy}" r="{r}" stroke="{col}" stroke-dasharray="{.75*C*n/top:.1f} {C:.1f}" {turn}/>')
-        right = cx - 12
-        counter(right, cy - r + 4.5, n, 13, "end", fill="#9A6700" if col == "#FFCC00" and theme == "light" else col)
-        a(f'<text x="{right-len(str(n))*8.4-5:.1f}" y="{cy-r+4.5}" font-size="13" class="s" text-anchor="end">{name}</text>')
+        r = 148 - i * gap; C = 2 * math.pi * r
+        col = th["other"] if name == "Other" else mix(*th["ramp"], i / max(len(rings) - 2, 1))
+        turn = f'transform="rotate(-90 {cx} {cy})" stroke-width="{gap*.68:.1f}" fill="none"'
+        a(f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" stroke="{accent}" stroke-opacity="{th["track"]}" stroke-dasharray="{.75*C:.1f} {C:.1f}" {turn}/>')
+        a(f'<circle class="rise ring" cx="{cx}" cy="{cy}" r="{r:.1f}" stroke="{col}" stroke-dasharray="{.75*C*n/top:.1f} {C:.1f}" {turn}/>')
+        right, y = cx - 9, cy - r + font * .36
+        counter(right, y, n, font, "end", fill=col)
+        a(f'<text x="{right-len(str(n))*font*.65-5:.1f}" y="{y:.1f}" font-size="{font}" class="s" text-anchor="end">{name}</text>')
 
-    # one chart for topics: columns, faded top part = forked
+    # one chart for topics: one block per repository, hollow = forked
     card(356, 370, 520, 370)
-    a(f'<rect x="376" y="387" width="12" height="12" rx="3.5" fill="{th["muted"]}"/><text x="394" y="398" font-size="13" class="g">mine</text>')
-    a(f'<rect x="440" y="387" width="12" height="12" rx="3.5" fill="{th["muted"]}" fill-opacity=".35"/><text x="458" y="398" font-size="13" class="g">forked to learn</text>')
-    base, step, most = 666, 500 / max(len(topics), 1), max((n for _, n, _ in topics), default=1)
+    a(f'<rect x="376" y="388" width="11" height="11" rx="1" fill="{accent}"/><text x="393" y="398" font-size="13" class="g">mine</text>')
+    a(f'<rect x="438.75" y="388.75" width="9.5" height="9.5" rx="1" fill="none" stroke="{accent}" stroke-width="1.5"/><text x="455" y="398" font-size="13" class="g">forked to learn</text>')
+    base, step, most = 704, 500 / max(len(topics), 1), max((n for _, n, _ in topics), default=1)
+    pitch = min(13, 250 / most); space = min(2.5, pitch * .25); wide = min(28, step - 14)
+    a(f'<rect x="372" y="{base+3}" width="488" height="1" fill="{th["muted"]}" fill-opacity=".4"/>')
     for i, (t, n, f) in enumerate(topics):
-        mid = 366 + step * i + step / 2; col = color(t); wide = min(28, step - 14); h = max(wide, 210 * n / most); mine = h * (n - f) / n
-        a(f'<linearGradient id="col{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity=".6"/></linearGradient>')
-        a(f'<clipPath id="p{i}"><rect x="{mid-wide/2:.1f}" y="{base-h:.1f}" width="{wide:.1f}" height="{h:.1f}" rx="{wide/2:.1f}"/></clipPath><g class="rise col"><g clip-path="url(#p{i})">')
-        a(f'<rect x="{mid-wide/2:.1f}" y="{base-h:.1f}" width="{wide:.1f}" height="{h-mine:.1f}" fill="{col}" fill-opacity=".30"/><rect x="{mid-wide/2:.1f}" y="{base-mine:.1f}" width="{wide:.1f}" height="{mine:.1f}" fill="url(#col{i})"/>')
-        a(f'<rect x="{mid-wide/2+5:.1f}" y="{base-h+7:.1f}" width="4" height="{max(h-20,6):.1f}" rx="2" fill="#fff" fill-opacity=".35"/></g></g>')
-        css.append(f".l{i}{{animation-name:l{i}}}@keyframes l{i}{{from{{transform:translateY({h-8:.1f}px)}}}}")
-        a(f'<g class="rise l{i}">'); counter(mid, base - h - 9, n, 17, "middle"); a('</g>')
-        a(f'<g transform="translate({mid-15:.1f} {base+10}) scale(.682)"><rect width="44" height="44" rx="13" fill="{col}"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{TOPIC_STYLE[t][1]}</g></g>')
-        a(f'<text x="{mid:.1f}" y="{base+60}" font-size="11" class="s" text-anchor="middle">{SHORT[t]}</text>')
+        mid = 366 + step * i + step / 2; seen = []
+        for k in range(1, n + 1):   # the blocks switch on one by one, in step with the number above them
+            when = 1 - math.sqrt(1 - k / n); seen.append(when)
+            look = f'fill="none" stroke="{accent}" stroke-width="1.4"' if k > n - f else f'fill="{accent}"'
+            edge = .7 if k > n - f else 0
+            a(f'<rect class="on" style="animation-delay:{START+DUR*when:.2f}s" x="{mid-wide/2+edge:.1f}" y="{base-k*pitch+space+edge:.1f}" width="{wide-2*edge:.1f}" height="{pitch-space-2*edge:.1f}" rx="1" {look}/>')
+        frames = f"0%{{transform:translateY({n*pitch:.1f}px)}}" + "".join(f"{100*w:.2f}%{{transform:translateY({(n-k-1)*pitch:.1f}px)}}" for k, w in enumerate(seen))
+        css.append(f"@keyframes l{i}{{{frames}}}.l{i}{{animation-name:l{i}}}")
+        a(f'<g class="cnt l{i}">'); counter(mid, base - n * pitch - 7, n, 16, "middle"); a('</g>')
+        a(f'<text class="g" x="{mid:.1f}" y="{base+22}" text-anchor="middle" style="font-family:{MONO.replace(chr(34), chr(39))};font-size:11.5px">{TAG[t]}</text>')
 
     # topic tiles, five per row
     tw = (872 - 4 * 12) / 5
     for i, (t, n, f) in enumerate(topics):
         x = 4 + (i % 5) * (tw + 12); y = 756 + (i // 5) * 120
         card(x, y, tw, 108, 22)
-        a(f'<g transform="translate({x+14:.1f} {y+14}) scale(.82)"><rect width="44" height="44" rx="13" fill="{color(t)}"/><g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{TOPIC_STYLE[t][1]}</g></g>')
+        a(f'<text x="{x+15:.1f}" y="{y+31}" style="font-family:{MONO.replace(chr(34), chr(39))};font-size:13px;fill:{accent}">~/{TAG[t]}</text>')
         counter(x + tw - 16, y + 43, n, 30, "end")
         fit = f' textLength="{tw-28:.0f}" lengthAdjust="spacingAndGlyphs"' if len(t) > 18 else ""
         a(f'<text x="{x+14:.1f}" y="{y+76}" font-size="14" class="s"{fit}>{t.replace("&", "&amp;")}</text>')
         a(f'<text x="{x+14:.1f}" y="{y+95}" font-size="12" class="g">{f"{f} forked to learn" if f else "all my own"}</text>')
 
     stops = lambda items: "".join(f'<stop offset="{o}" stop-color="{c}" stop-opacity="{v}"/>' for o, c, v in items)
-    blobs = ((110, 270, 120, "#007AFF"), (720, 260, 130, "#5AC8FA"), (170, 600, 150, "#34C759"), (650, 540, 170, "#007AFF"),
-             (80, 890, 120, "#FF9500"), (500, 880, 150, "#5AC8FA"), (830, 800, 110, "#AF52DE"))
+    blobs = ((110, 270, 120, "#2BD966"), (720, 260, 130, "#3D6B85"), (170, 600, 150, "#238636"), (650, 540, 170, "#3D6B85"),
+             (80, 890, 120, "#238636"), (500, 880, 150, "#3D6B85"), (830, 800, 110, "#2EA043"))
     glow = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" fill-opacity="{th["blob"]}"/>' for x, y, r, c in blobs)
     (r1, r2, r3), (sc, s1, s2, s3), (g1, g2, g3) = th["rim"], th["shine"], th["glass"]
     defs = (f'<defs><g id="glow" filter="url(#wash)">{glow}</g><filter id="wash" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1280" height="{H+400}"><feGaussianBlur stdDeviation="50"/></filter>'
@@ -231,7 +241,7 @@ def build(repos, theme):
 
     md = ["## My GitHub\n\nGitHub is not just a place to publish code. It is a place to read and learn.\n",
           f'<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="{RAW}/stats-dark.svg"><img src="{RAW}/stats-light.svg" alt="{label}" width="100%"></picture></p>\n',
-          "## Code Projects by Language\n\n| Language | Projects |\n|:--|--:|"] + [f"| {n} | {c} |" for n, c in langs] + [
+          "## Code Projects by Language and Tool\n\n| Language or tool | Projects |\n|:--|--:|"] + [f"| {n} | {c} |" for n, c in langs] + [
           "\n## Repositories by Topic\n\n| Topic | Repositories | Forked to learn |\n|:--|--:|--:|"] + [f"| {t} | {n} | {f} |" for t, n, f in topics]
     return svg, "\n".join(md) + "\n"
 
