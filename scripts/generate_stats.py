@@ -93,7 +93,7 @@ def terminal(a, css):
           f'style="fill:{color}{extra}"{weight}>{text}</text>')
     a('<rect x="4.5" y="4.5" width="871" height="145" rx="18" fill="#050505" stroke="#30363D"/>')
     for i, c in enumerate(("#FF5F57", "#FEBC2E", "#28C840")): a(f'<circle cx="{28+i*20}" cy="26" r="6" fill="{c}"/>')
-    prompt, cmd = "pouria@github:~$ ", "whoami"
+    prompt, cmd = "POuria25@github:~$ ", "whoami"
     cx = x0 + len(prompt) * cw
     line(64, x0, prompt.strip(), "#1FAF4A")
     keys = ["0%{transform:translateX(0);opacity:1}"]
