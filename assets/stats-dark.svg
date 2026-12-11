@@ -50,17 +50,17 @@
 <circle cx="28" cy="26" r="6" fill="#FF5F57"/>
 <circle cx="48" cy="26" r="6" fill="#FEBC2E"/>
 <circle cx="68" cy="26" r="6" fill="#28C840"/>
-<text class="mono" x="28" y="64" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A">pouria@github:~$</text>
-<text class="mono on" x="232" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.50s">w</text>
-<text class="mono on" x="244" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.68s">h</text>
-<text class="mono on" x="256" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.86s">o</text>
-<text class="mono on" x="268" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.04s">a</text>
-<text class="mono on" x="280" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.22s">m</text>
-<text class="mono on" x="292" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.40s">i</text>
-<rect class="c1" x="232" y="47" width="11" height="21" fill="#39FF6A"/>
+<text class="mono" x="28" y="64" textLength="216" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A">POuria25@github:~$</text>
+<text class="mono on" x="256" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.50s">w</text>
+<text class="mono on" x="268" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.68s">h</text>
+<text class="mono on" x="280" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:0.86s">o</text>
+<text class="mono on" x="292" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.04s">a</text>
+<text class="mono on" x="304" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.22s">m</text>
+<text class="mono on" x="316" y="64" textLength="12" lengthAdjust="spacingAndGlyphs" style="fill:#39FF6A;animation-delay:1.40s">i</text>
+<rect class="c1" x="256" y="47" width="11" height="21" fill="#39FF6A"/>
 <text class="mono on" x="28" y="96" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#B6FFC9;animation-delay:1.70s" font-weight="700">Pouria Katouzian</text>
-<text class="mono on" x="28" y="128" textLength="192" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A;animation-delay:1.90s">pouria@github:~$</text>
-<g class="on" style="animation-delay:1.9s"><rect class="blink" x="232" y="111" width="11" height="21" fill="#39FF6A"/></g>
+<text class="mono on" x="28" y="128" textLength="216" lengthAdjust="spacingAndGlyphs" style="fill:#1FAF4A;animation-delay:1.90s">POuria25@github:~$</text>
+<g class="on" style="animation-delay:1.9s"><rect class="blink" x="256" y="111" width="11" height="21" fill="#39FF6A"/></g>
 <text x="8" y="196" font-size="30" class="b">GitHub</text><text x="130" y="196" font-size="16" class="g">Publish, read and learn</text><text x="872" y="196" font-size="14" class="g" text-anchor="end">11 December 2026</text>
 <clipPath id="c0"><rect x="4" y="212" width="872" height="104" rx="24"/></clipPath><g clip-path="url(#c0)"><use href="#glow"/></g>
 <rect x="4" y="212" width="872" height="104" rx="24" fill="url(#glass)"/>
