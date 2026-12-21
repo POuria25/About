@@ -2,7 +2,7 @@
 
 GitHub is not just a place to publish code. It is a place to read and learn.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/POuria25/About/main/assets/stats-dark.svg"><img src="https://raw.githubusercontent.com/POuria25/About/main/assets/stats-light.svg" alt="Pouria Katouzian: 60 repositories, 11 private, 49 public" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/POuria25/About/main/assets/stats-dark.svg"><img src="https://raw.githubusercontent.com/POuria25/About/main/assets/stats-light.svg" alt="Pouria Katouzian: 61 repositories, 11 private, 50 public" width="100%"></picture></p>
 
 ## Code Projects by Language and Tool
 
@@ -32,7 +32,7 @@ GitHub is not just a place to publish code. It is a place to read and learn.
 | AI & agents | 3 | 0 |
 | Automation | 3 | 0 |
 | Systems & algorithms | 18 | 0 |
-| Games | 6 | 0 |
+| Games | 7 | 1 |
 | Apps & web | 9 | 0 |
 | Learning | 2 | 2 |
 | Other | 2 | 0 |
